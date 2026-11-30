@@ -1,13 +1,14 @@
-### Hey, I'm Kishore 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img alt="Kishore. Typing things into existence." src="assets/banner-light.svg" width="100%">
+</picture>
 
-**Building**
+<br>
 
-- [**sikemux**](https://github.com/nodelike/sikemux) — the IDE for you and your coding agents. Bring Claude Code, Codex or OpenCode; it gives them your shell, browser, logs and deploys in one 25 MB native app for macOS and Linux, with a phone app to follow along. Rust + GPUI.
+I'm Kishore. Most days I'm typing away at whatever refused to leave my head until I built it.
 
-**Usually working with**
+Right now that's [**sikemux**](https://github.com/nodelike/sikemux). It gives the AI helpers you build with a desk right next to yours, and pings your phone whenever they need your call.
 
-Go · TypeScript · Rust · React Native · Next.js · PostgreSQL · Redis · AWS · Terraform · Docker
+<br>
 
-**Elsewhere**
-
-[sikemux.com](https://sikemux.com) · [nodelike.com](https://nodelike.com) · [LinkedIn](https://www.linkedin.com/in/kishore-gunalan-474646256/) · [X](https://x.com/nodelike) · [contact@nodelike.com](mailto:contact@nodelike.com)
+[sikemux.com](https://sikemux.com) &nbsp;·&nbsp; [nodelike.com](https://nodelike.com) &nbsp;·&nbsp; [X](https://x.com/nodelike) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/kishore-gunalan-474646256/) &nbsp;·&nbsp; [contact@nodelike.com](mailto:contact@nodelike.com)
