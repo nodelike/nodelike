@@ -7,7 +7,8 @@
 
 I'm Kishore. Most days I'm typing away at whatever refused to leave my head until I built it.
 
-Right now that's [**sikemux**](https://github.com/nodelike/sikemux). It gives the AI helpers you build with a desk right next to yours, and pings your phone whenever they need your call.
+- [**sikemux**](https://github.com/nodelike/sikemux). Own your software factory. Agents build and ship. You make the calls. Open source, MIT.
+- [**contoureq**](https://github.com/nodelike/contoureq). Ultra-low-latency, driverless 10-band system-wide equalizer for macOS.
 
 <br>
 
