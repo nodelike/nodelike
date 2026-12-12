@@ -10,6 +10,8 @@
 
 [**sikemux**](https://github.com/nodelike/sikemux) &nbsp;·&nbsp; [sikemux.com](https://sikemux.com)<br>Own your software factory. Agents build and ship. You make the calls. Open source, MIT.
 
+[**anumana**](https://github.com/nodelike/anumana) &nbsp;·&nbsp; [nodelike.com/research](https://nodelike.com/research)<br>Open AI inference lab. Reproducible benchmarks, verified GPU kernels, upstream fixes.
+
 [**contoureq**](https://github.com/nodelike/contoureq)<br>Ultra-low-latency, driverless 10-band system-wide equalizer for macOS.
 
 <br>
